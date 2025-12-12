@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Devaki M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Devaki M</div>
+      <button class="nav-toggle" aria-label="open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ABOUT HERO -->
+  <header class="hero about-hero">
+    <div class="hero-content container">
+      <div class="intro">
+        <h1>About Me</h1>
+        <p class="lead">I am Devaki M, an Electronics & Instrumentation Engineering student with a passion for embedded systems, automation, sensors, and practical engineering solutions. I enjoy developing projects that bridge theory and real-world applications.</p>
+
+        <p>My journey began with exploring sensors and microcontrollers during coursework, leading to hands-on projects like <strong>MediMate</strong>, an RFID-based automated drug dispenser. I combine technical knowledge with creative problem-solving to deliver effective solutions.</p>
+        <p>I went many Throwball Matches and secured position which made me to be confident to meet new peoples and environment and I learnt Team work makes a major role in sports.</p>
+      </div>
+
+      <aside class="hero-cards">
+        <div class="card stat">
+          <div class="stat-value">3<sup>rd</sup> Yr</div>
+          <div class="stat-label">B.E Student</div>
+        </div>
+        <div class="card stat">
+          <div class="stat-value">🏆</div>
+          <div class="stat-label">National Athlete</div>
+        </div>
+        <div class="card stat">
+          <div class="stat-value">💡</div>
+          <div class="stat-label">Problem Solver</div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Devaki M</div>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

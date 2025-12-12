@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Education — Devaki M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Devaki M</div>
+      <button class="nav-toggle" aria-label="open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html" class="active">Education</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="container education">
+    <h1 class="section-title">Education</h1>
+    <div class="grid-2">
+      <div class="card edu-card">
+        <h3>Bachelor of Engineering (B.E)</h3>
+        <p><strong>Kongu Engineering College</strong> | Electronics & Instrumentation Engineering</p>
+        <p>2023 — 2027</p>
+        <p>CGPA : 8.21</p>
+      </div>
+      <div class="card edu-card">
+        <h3>Schooling</h3>
+        <p><strong>Bharathi Matric Higher Secondary School</strong></p>
+        <p>Completed 2023 | 88.5%</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Devaki M</div>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

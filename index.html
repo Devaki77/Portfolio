@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Devaki M — Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; margin: 0; }
+
+    /* NAVBAR */
+    .nav {
+      background: #0a3d62;
+      color: white;
+      padding: 15px 0;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 20px;
+    }
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    .nav-links a {
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .nav-links a:hover {
+      color: #82ccdd;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 100px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .section-title {
+      font-size: 34px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: #0a3d62;
+    }
+
+    /* HOME */
+    .home-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      padding-top: 120px;
+    }
+    .home-wrapper img {
+      width: 280px;
+      height: 330px;
+      border-radius: 18px;
+      object-fit: cover;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+    }
+    .home-text {
+      max-width: 600px;
+    }
+
+    /* GRID */
+    .grid-2, .grid-3 {
+      display: grid;
+      gap: 20px;
+    }
+    .grid-2 { grid-template-columns: repeat(2,1fr); }
+    .grid-3 { grid-template-columns: repeat(3,1fr); }
+
+    /* CARDS */
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+    }
+    h3 { color: #0a3d62; }
+
+    /* FOOTER */
+    footer {
+      background: #0a3d62;
+      padding: 20px 0;
+      color: white;
+      text-align: center;
+      margin-top: 40px;
+    }
+    footer a { color: #82ccdd; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Devaki M</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="DOC-20250913-WA0005.pdf.pdf" download>Download Resume</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HOME -->
+<section id="home" style="padding-top:130px;">
+  <div style="
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+  ">
+
+    <!-- LEFT: CIRCULAR PHOTO -->
+    <div>
+      <img src="devaki-photo.jpg.jpg" alt="Devaki Photo" style="
+        width: 260px;
+        height: 260px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      ">
+    </div>
+
+    <!-- RIGHT SIDE TEXT -->
+    <div style="flex: 1; min-width: 300px;">
+      <h1 style="font-size:36px; font-weight:800; color:#0a3d62; margin-bottom:10px;">
+        Hello — I'm Devaki M
+      </h1>
+
+      <p style="font-size:16px; line-height:26px; margin-bottom:20px;">
+        Electronics & Instrumentation Engineering student — focused on 
+        <strong>embedded systems, automation, sensors</strong> and practical engineering solutions.
+      </p>
+
+      <!-- BUTTONS -->
+      <div style="display:flex; gap:15px; margin-bottom:25px;">
+        <a href="DOC-20250913-WA0005.pdf.pdf" download style="
+          background:#0a3d62;
+          color:white;
+          padding:10px 18px;
+          border-radius:10px;
+          text-decoration:none;
+          font-weight:600;
+          box-shadow:0 4px 10px rgba(0,0,0,0.15);
+        ">
+          Download Resume
+        </a>
+
+        <a href="#projects" style="
+          background:white;
+          color:#0a3d62;
+          padding:10px 18px;
+          border-radius:10px;
+          border:2px solid #0a3d62;
+          text-decoration:none;
+          font-weight:600;
+        ">
+          View Projects
+        </a>
+      </div>
+
+      <!-- SMALL TAG BUTTONS -->
+      <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:25px;">
+        <a href="#education" style="background:#ecf5ff; padding:8px 12px; border-radius:8px; text-decoration:none; color:#0a3d62; font-weight:600;">🎓 Education</a>
+        <a href="#achievements" style="background:#ecf5ff; padding:8px 12px; border-radius:8px; text-decoration:none; color:#0a3d62; font-weight:600;">🏆 Achievements</a>
+        <a href="#contact" style="background:#ecf5ff; padding:8px 12px; border-radius:8px; text-decoration:none; color:#0a3d62; font-weight:600;">📨 Contact</a>
+      </div>
+
+      <!-- THREE CARDS -->
+      <div style="
+        display:grid;
+        grid-template-columns: repeat(2,1fr);
+        gap:15px;
+        max-width:500px;
+      ">
+
+        <div style="background:white; padding:15px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
+          <h3 style="margin:0; color:#0a3d62;">B.E</h3>
+          <p style="margin:5px 0;">Kongu Engineering College</p>
+        </div>
+
+        <div style="background:white; padding:15px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.1); text-align:center;">
+          <h3 style="margin:0; color:#0a3d62;">MediMate</h3>
+          <p style="margin:5px 0;">RFID Drug Dispenser</p>
+        </div>
+
+        <div style="
+          grid-column: span 2;
+          background:white;
+          padding:15px;
+          border-radius:12px;
+          box-shadow:0 4px 12px rgba(0,0,0,0.1);
+          text-align:center;
+        ">
+          <h3 style="margin:0; color:#0a3d62;">🏅 National Player</h3>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h1 class="section-title">About Me</h1>
+    <p>I am an Engineering student interested in Embedded Systems, Automation, Controllers and IoT-based solutions. My curiosity towards microcontrollers made me build projects like an RFID-based automated medicine dispenser.</p>
+    <p>I am also a Throwball National Player — sports taught me discipline, leadership, confidence, and teamwork.</p>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <h1 class="section-title">Education</h1>
+    <div class="grid-2">
+      <div class="card">
+        <h3>B.E • Electronics & Instrumentation Engineering</h3>
+        <p>Kongu Engineering College (2023–2027)</p>
+        <p><strong>CGPA:</strong> 8.21</p>
+      </div>
+      <div class="card">
+        <h3>Higher Secondary School</h3>
+        <p>Bharathi Matric Hr Sec School</p>
+        <p><strong>Completed:</strong> 2023 • 88.5%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section id="achievements">
+    <h1 class="section-title">Achievements</h1>
+    <div class="grid-3">
+      <div class="card">
+        <h3>National Player</h3>
+        <p>Represented the state in the 32nd National Federation Cup (Throwball), Bhilai — secured 3rd place.</p>
+        <p>1st Prize — Senior State Throwball Championship (Erode).</p>
+        <p>1st Prize — Open State Throwball Masters Cup (Chennai).</p>
+      </div>
+      <div class="card">
+        <h3>Projects</h3>
+        <p>RFID-based automated drug dispenser showcased in college exhibition.</p>
+      </div>
+      <div class="card">
+        <h3>Certifications</h3>
+        <p>NPTEL – Sensor Technologies</p>
+        <p>MATLAB Essentials</p>
+        <p>Semi-Autonomous Robot Course — IISc Bangalore</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h1 class="section-title">Projects</h1>
+    <div class="grid-3">
+      <div class="card">
+        <h3>MediMate</h3>
+        <p>RFID-based automated drug dispenser with microcontroller logic.</p>
+      </div>
+      <div class="card">
+        <h3>Temperature & Humidity Monitor</h3>
+        <p>IoT system for real-time environmental monitoring.</p>
+      </div>
+      <div class="card">
+        <h3>Automatic Plant Watering</h3>
+        <p>Smart irrigation using moisture sensors and microcontroller.</p>
+      </div>
+    </div>
+
+    <h1 class="section-title" style="margin-top:50px;">Papers</h1>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Industry 5.0</h3>
+        <p>Human–technology collaboration for smart industrial solutions.</p>
+      </div>
+      <div class="card">
+        <h3>Fault Detection & Diagnosis</h3>
+        <p>Analysis for early identification of industrial faults.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h1 class="section-title">Skills</h1>
+    <div class="grid-3">
+      <div class="card">
+        <h3>Embedded Systems</h3>
+        <p>Arduino, ESP32, STM32, sensor integration, prototyping.</p>
+      </div>
+      <div class="card">
+        <h3>Automation & Control</h3>
+        <p>PID, relay logic, motor control, instrumentation.</p>
+      </div>
+      <div class="card">
+        <h3>Programming & Tools</h3>
+        <p>C, C++, Python, MATLAB, Proteus, Fritzing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h1 class="section-title">Contact</h1>
+
+    <div class="grid-2">
+      <div>
+        <h3>Contact Details</h3>
+        <p>Email: <a href="mailto:devaki14@gmail.com">devaki14@gmail.com</a></p>
+        <p>Phone: +91-8248614893</p>
+        <p>LinkedIn: <a href="#">linkedin.com/in/devaki</a></p>
+        <p>GitHub: <a href="#">github.com/devaki</a></p>
+      </div>
+
+      <form>
+  <div style="display: flex; flex-direction: column; gap: 15px; width: 350px;">
+
+    <label>Name</label>
+    <input type="text" style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+
+    <label>Email</label>
+    <input type="email" style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+
+    <label>Message</label>
+    <textarea rows="4" style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;"></textarea>
+
+    <button style="
+      width: 150px;
+      padding: 12px;
+      border: none;
+      background: #004aad;
+      color: #fff;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    ">
+      Send Message
+    </button>
+
+  </div>
+</form>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Devaki M • All Rights Reserved
+  </footer>
+
+</body>
+</html>

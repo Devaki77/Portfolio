@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Achievements — Devaki M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Devaki M</div>
+      <button class="nav-toggle" aria-label="open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievements.html" class="active">Achievements</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="container achievements">
+    <h1 class="section-title">Achievements</h1>
+    <div class="grid-3">
+      <div class="card achievement-card">
+        <h3>National Player</h3>
+        <p>Represented the state in 32nd National Level Federation Cup Throwball Championship at Bhilai,Chattisgarh, securing third place.</p>
+        <p>Won First Prize in 32nd Senior State Throwball Championship in Erode.</p>
+        <p>Won First Prize in Open State Throwball Masters Cup in Chennai.</p>
+      </div>
+      <div class="card achievement-card">
+        <h3>Project</h3>
+        <p>RFID-based automated drug dispenser — recognized in college exhibition.</p>
+      </div>
+      <div class="card achievement-card">
+        <h3>Certifications</h3>
+        <p>NPTEL - Sensor Technologies</p>
+        <p>MATLAB Essentials</p>
+        <p>Semi Autonomous Robot-International Course by IISc Banglore</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Devaki M</div>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

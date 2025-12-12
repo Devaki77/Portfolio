@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Devaki M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Devaki M</div>
+      <button class="nav-toggle" aria-label="open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="container contact">
+    <h1 class="section-title">Get in Touch</h1>
+
+    <div class="grid-2">
+      <div class="contact-info">
+        <h3>Contact Details</h3>
+        <p>Email: <a href="mailto:devaki@example.com">devaki14@gmail.com</a></p>
+        <p>Phone: +91-8248614893</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/devaki" target="_blank">linkedin.com/in/devaki</a></p>
+        <p>GitHub: <a href="https://github.com/devaki" target="_blank">github.com/devaki</a></p>
+      </div>
+
+      <form>
+  <div style="display: flex; flex-direction: column; gap: 15px; width: 350px;">
+
+    <label>Name</label>
+    <input type="text" style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+
+    <label>Email</label>
+    <input type="email" style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;">
+
+    <label>Message</label>
+    <textarea rows="4" style="padding: 10px; border: 1px solid #ccc; border-radius: 6px;"></textarea>
+
+    <button style="
+      width: 150px;
+      padding: 12px;
+      border: none;
+      background: #004aad;
+      color: #fff;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    ">
+      Send Message
+    </button>
+
+  </div>
+</form>
+
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Devaki M</div>
+      <div class="footer-links">
+        <a href="resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

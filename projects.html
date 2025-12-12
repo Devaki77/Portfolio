@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects — Devaki M</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">Devaki M</div>
+      <button class="nav-toggle" aria-label="open menu">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="achievements.html">Achievements</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="container projects">
+    <h1 class="section-title">Projects</h1>
+    <div class="grid-3">
+      <div class="card project-card">
+        <h3>MediMate</h3>
+        <p>RFID-based automated drug dispenser — accurate medicine dispensing system with microcontroller logic.</p>
+      </div>
+      <div class="card project-card">
+        <h3>Temperature & Humidity Monitor</h3>
+        <p>IoT-enabled system using sensors to monitor environmental conditions in real time.</p>
+      </div>
+      <div class="card project-card">
+        <h3>Automatic Plant Watering System</h3>
+        <p>Microcontroller-based automated watering system for smart gardening solutions.</p>
+      </div>
+    </div>
+
+    <section class="container projects">
+    <h1 class="section-title">Papers</h1>
+    <div class="grid-3">
+      <div class="card project-card">
+        <h3>Industry 5.o</h3>
+        <p>Focuses on human-technology collabration for smarter solutions.</p>
+      </div>
+      <div class="card project-card">
+        <h3>Fault Detection and diagnosis industrieI</h3>
+        <p>Timely Identification and analysis of faults in Industrial systems</p>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 Devaki M</div>
+      <div class="footer-links">
+        <a href="contact.html">Contact</a>
+        <a href="resume.pdf" download>Download Resume</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
